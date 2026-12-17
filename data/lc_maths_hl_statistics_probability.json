@@ -1,0 +1,2799 @@
+{
+  "title": "Leaving Certificate Higher Level Statistics and Probability question index",
+  "syllabus": "For examination from 2015",
+  "coverage": "2015-2026 main; 2022-2025 deferred; papers 1 and 2 screened",
+  "classification": "Primary learning-outcome section; independent sets of subparts separated where possible; original paper page clips in PDF points. No exam-question text is copied into this index. All entries found in Paper 2.",
+  "topics": {
+    "1.1": "Counting",
+    "1.2": "Concepts of probability",
+    "1.3": "Outcomes of random processes",
+    "1.4": "Statistical reasoning",
+    "1.5": "Finding, collecting and organising data",
+    "1.6": "Representing data graphically and numerically",
+    "1.7": "Analysing, interpreting and drawing inferences from data"
+  },
+  "entries": [
+    {
+      "year": 2018,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 3,
+      "parts": "all",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2018-P2.pdf",
+      "local_path": "documents/lc-maths/2018-e97364da60d959b8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 6,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "b",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2019-P2.pdf",
+      "local_path": "documents/lc-maths/2019-0d5bce2d1d958673.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "all",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 14,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 15,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "c",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+      "local_path": "documents/lc-maths/2024-0264d5b1a86c06ce.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 15,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "a",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 14,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "b",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+      "local_path": null,
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            282.8,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 13,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2016,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2016-P2.pdf",
+      "local_path": "documents/lc-maths/2016-60c143ed2b2eaae3.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 8,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2016,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2016-P2.pdf",
+      "local_path": "documents/lc-maths/2016-60c143ed2b2eaae3.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 9,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.1"
+      ]
+    },
+    {
+      "year": 2018,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2018-P2.pdf",
+      "local_path": "documents/lc-maths/2018-e97364da60d959b8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 3,
+          "clip_points": [
+            35,
+            124.5,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "a",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2019-P2.pdf",
+      "local_path": "documents/lc-maths/2019-0d5bce2d1d958673.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            121,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.1"
+      ]
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2019-P2.pdf",
+      "local_path": "documents/lc-maths/2019-0d5bce2d1d958673.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 14,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 15,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+      "local_path": "documents/lc-maths/2020-047919572be81c9c.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 13,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "a",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+      "local_path": "documents/lc-maths/2020-047919572be81c9c.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 14,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            403.5
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            119.1,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022D-P2.pdf",
+      "local_path": "documents/lc-maths/2022-6091b2af30aa83f8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 6,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 7,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 13,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+      "local_path": "documents/lc-maths/2024-0264d5b1a86c06ce.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 6,
+          "clip_points": [
+            35,
+            35,
+            560.4,
+            785
+          ]
+        },
+        {
+          "pdf_page": 7,
+          "clip_points": [
+            35,
+            35,
+            560.4,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "b",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 13,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 3,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 8,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 9,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "b",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 7,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 3,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 8,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 9,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2015,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2015-P2.pdf",
+      "local_path": "documents/lc-maths/2015-f1b4ca2e64a78674.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 3,
+          "clip_points": [
+            35,
+            119.7,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2017-P2.pdf",
+      "local_path": "documents/lc-maths/2017-4f9387cec9a91eb6.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 3,
+          "clip_points": [
+            35,
+            110.7,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2018,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "all",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2018-P2.pdf",
+      "local_path": "documents/lc-maths/2018-e97364da60d959b8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.6"
+      ]
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "b",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+      "local_path": "documents/lc-maths/2020-047919572be81c9c.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 14,
+          "clip_points": [
+            35,
+            399.5,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 15,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P2.pdf",
+      "local_path": "documents/lc-maths/2021-210087cb53e29c4a.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            109.8,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79bff7dad713a671.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            114.5,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "a",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 6,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.7"
+      ]
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.4",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+      "local_path": "documents/lc-maths/2024-0264d5b1a86c06ce.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            111,
+            560.4,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.4,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.6"
+      ]
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "all",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2017-P2.pdf",
+      "local_path": "documents/lc-maths/2017-4f9387cec9a91eb6.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.4"
+      ]
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022D-P2.pdf",
+      "local_path": "documents/lc-maths/2022-6091b2af30aa83f8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            109.8,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "a",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79bff7dad713a671.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.4"
+      ]
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 6,
+      "parts": "b",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 15,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 4,
+      "parts": "all",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 10,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 11,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 1,
+      "parts": "all",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+      "local_path": null,
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            115.7,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2015,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "all",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2015-P2.pdf",
+      "local_path": "documents/lc-maths/2015-f1b4ca2e64a78674.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 4,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "all",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 13,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 5,
+      "parts": "a",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "A",
+      "question": 2,
+      "parts": "all",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+      "local_path": null,
+      "source_page_clips": [
+        {
+          "pdf_page": 6,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 7,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a)-(b",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022D-P2.pdf",
+      "local_path": "documents/lc-maths/2022-6091b2af30aa83f8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 19,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "c",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+      "local_path": "documents/lc-maths/2024-0264d5b1a86c06ce.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            35,
+            560.4,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "d",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 27,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "c)-(d",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 26,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "b",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 26,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "c",
+      "syllabus_section": "1.1",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 30,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2015,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2015-P2.pdf",
+      "local_path": "documents/lc-maths/2015-f1b4ca2e64a78674.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 13,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 14,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "b",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2017-P2.pdf",
+      "local_path": "documents/lc-maths/2017-4f9387cec9a91eb6.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 14,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 15,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "all",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2017-P2.pdf",
+      "local_path": "documents/lc-maths/2017-4f9387cec9a91eb6.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 16,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 17,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "c",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P2.pdf",
+      "local_path": "documents/lc-maths/2021-210087cb53e29c4a.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 21,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.1"
+      ]
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "b)-(c",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P2.pdf",
+      "local_path": "documents/lc-maths/2021-210087cb53e29c4a.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 26,
+          "clip_points": [
+            35,
+            379,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 27,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "d",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 23,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "d",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            361.7,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.1"
+      ]
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "c",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022D-P2.pdf",
+      "local_path": "documents/lc-maths/2022-6091b2af30aa83f8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            394.9
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "d",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79bff7dad713a671.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 22,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 23,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "b",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 24,
+          "clip_points": [
+            35,
+            399.7,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 7,
+      "parts": "c",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+      "local_path": "documents/lc-maths/2024-0264d5b1a86c06ce.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 17,
+          "clip_points": [
+            35,
+            301.6,
+            560.4,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "c",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 26,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "a",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 24,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 25,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            395.3
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "e",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 30,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "a",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 24,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 25,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "c",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+      "local_path": null,
+      "source_page_clips": [
+        {
+          "pdf_page": 22,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            397.9
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.1"
+      ]
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "c",
+      "syllabus_section": "1.2",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+      "local_path": null,
+      "source_page_clips": [
+        {
+          "pdf_page": 30,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+      "local_path": "documents/lc-maths/2020-047919572be81c9c.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 19,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.6"
+      ]
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "d",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+      "local_path": "documents/lc-maths/2020-047919572be81c9c.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 22,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P2.pdf",
+      "local_path": "documents/lc-maths/2021-210087cb53e29c4a.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 19,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "a",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P2.pdf",
+      "local_path": "documents/lc-maths/2021-210087cb53e29c4a.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 25,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 26,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            383
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "a)-(c",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 28,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            365.7
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "e",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 30,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.6"
+      ]
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "d",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022D-P2.pdf",
+      "local_path": "documents/lc-maths/2022-6091b2af30aa83f8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            390.9,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 21,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "c",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 25,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.2"
+      ]
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "a",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 27,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 7,
+      "parts": "a)-(b",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+      "local_path": "documents/lc-maths/2024-0264d5b1a86c06ce.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 16,
+          "clip_points": [
+            35,
+            111.2,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 17,
+          "clip_points": [
+            35,
+            35,
+            560.4,
+            305.6
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "b",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 25,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "b",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 25,
+          "clip_points": [
+            35,
+            391.3,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "c",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 27,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "a)-(b",
+      "syllabus_section": "1.3",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+      "local_path": null,
+      "source_page_clips": [
+        {
+          "pdf_page": 28,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a",
+      "syllabus_section": "1.4",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 21,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.6"
+      ]
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "d",
+      "syllabus_section": "1.5",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            351.4,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.4"
+      ]
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "e",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+      "local_path": "documents/lc-maths/2020-047919572be81c9c.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 23,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "b)-(c",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+      "local_path": "documents/lc-maths/2022-d8b5ebf80bd29176.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 22,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 7,
+      "parts": "a)-(d",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022D-P2.pdf",
+      "local_path": "documents/lc-maths/2022-6091b2af30aa83f8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 16,
+          "clip_points": [
+            35,
+            112.2,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 17,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.4"
+      ]
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "a",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 24,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            403.7
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "d",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 26,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "a",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 24,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.4"
+      ]
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a)-(b",
+      "syllabus_section": "1.6",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+      "local_path": null,
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 21,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.4"
+      ]
+    },
+    {
+      "year": 2016,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 9,
+      "parts": "all",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2016-P2.pdf",
+      "local_path": "documents/lc-maths/2016-60c143ed2b2eaae3.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 16,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 17,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2017-P2.pdf",
+      "local_path": "documents/lc-maths/2017-4f9387cec9a91eb6.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 12,
+          "clip_points": [
+            35,
+            505.2,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 13,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2018,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a)-(b",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2018-P2.pdf",
+      "local_path": "documents/lc-maths/2018-e97364da60d959b8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 15,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 16,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "all",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2019-P2.pdf",
+      "local_path": "documents/lc-maths/2019-0d5bce2d1d958673.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 21,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "b)-(c",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+      "local_path": "documents/lc-maths/2020-047919572be81c9c.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 21,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "b",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P2.pdf",
+      "local_path": "documents/lc-maths/2021-210087cb53e29c4a.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 7,
+      "parts": "e",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022D-P2.pdf",
+      "local_path": "documents/lc-maths/2022-6091b2af30aa83f8.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 18,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 8,
+      "parts": "a)-(c",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79bff7dad713a671.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 20,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 21,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "b)-(c",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023D-P2.pdf",
+      "local_path": "documents/lc-maths/2023-79a36341a542a55e.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 28,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        },
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            35,
+            560.2,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 7,
+      "parts": "d",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+      "local_path": "documents/lc-maths/2024-0264d5b1a86c06ce.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 18,
+          "clip_points": [
+            35,
+            35,
+            560.4,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": []
+    },
+    {
+      "year": 2024,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 7,
+      "parts": "all",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024D-P2.pdf",
+      "local_path": "documents/lc-maths/2024-86a67c187032908f.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 16,
+          "clip_points": [
+            35,
+            124.1,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 17,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 18,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 19,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "a)-(c",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+      "local_path": "documents/lc-maths/2025-d850a8fb9a009b43.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 27,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 28,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            355.4
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    },
+    {
+      "year": 2025,
+      "sitting": "deferred",
+      "paper": 2,
+      "exam_section": "B",
+      "question": 10,
+      "parts": "a)-(b",
+      "syllabus_section": "1.7",
+      "source_url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025D-P2.pdf",
+      "local_path": "documents/lc-maths/2025-e78fe93679d66a0b.pdf",
+      "source_page_clips": [
+        {
+          "pdf_page": 28,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        },
+        {
+          "pdf_page": 29,
+          "clip_points": [
+            35,
+            35,
+            560.3,
+            785
+          ]
+        }
+      ],
+      "related_syllabus_sections": [
+        "1.3"
+      ]
+    }
+  ]
+}
