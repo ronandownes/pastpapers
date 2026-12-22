@@ -61,6 +61,31 @@ footer{margin-top:.65rem;border-top:1px solid var(--line);padding:.45rem 0;color
 
 .topic-links{display:flex;flex-wrap:wrap;gap:.3rem .8rem;margin:0 0 .55rem}.dots a{width:24px;height:24px}.red{background:#e63329}.green{background:#3fae49}.blue{background:#2d7dd2}.black{background:#1a1a1a}
 .featured-papers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 18px}.featured-papers a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid #cbd5dc;border-radius:8px;background:#f8fafb;text-decoration:none;color:#172a2c;min-width:0}.featured-papers a:hover{border-color:#165681;background:#eef3f6}.featured-papers small{color:#53626b;font-size:.81rem}.featured-papers strong{font-size:clamp(1.05rem,3vw,1.45rem);line-height:1.2;color:#165681}.featured-papers span{font-size:.82rem;color:#53626b}.archive-heading{margin:0 0 .4rem;font-size:1.13rem}@media(max-width:440px){.featured-papers{gap:7px}.featured-papers a{padding:10px}.featured-papers span{font-size:.75rem}}
+
+/* Student-first entrance; the complete legacy archive is still available below. */
+body{background:#f4f7f7;color:#172a2c;font:15px/1.45 system-ui,sans-serif}
+.masthead{background:#fff;border-bottom:1px solid #dce4e4}
+.masthead h1{font:700 clamp(20px,3vw,26px)/1.2 system-ui,sans-serif;color:#172a2c;letter-spacing:-.03em}
+.student-start{max-width:1060px;margin:40px auto 28px}
+.student-start h2{color:#172a2c;font:750 clamp(24px,4vw,36px)/1.15 system-ui,sans-serif;letter-spacing:-.04em;margin:0 0 6px}
+.student-start>p{color:#607277;font-size:16px;margin:0 0 24px}
+.featured-papers{gap:16px;margin:0 0 18px}
+.featured-papers .level-card{min-height:214px;padding:24px;gap:12px;background:#fff;border:1px solid #cbd9dc;border-radius:12px;box-shadow:0 2px 6px #152b3110}
+.featured-papers .level-card:hover{border-color:#174e94;background:#fff;box-shadow:0 4px 14px #174e9415}
+.featured-papers .level-code{display:grid;place-items:center;width:44px;height:44px;border-radius:9px;background:#e8eff9;font-size:16px;font-weight:750;color:#174e94}
+.featured-papers .level-card:nth-child(2) .level-code{background:#e5f1e8;color:#277344}
+.featured-papers .level-card strong{font-size:clamp(22px,3vw,30px);color:#172a2c;line-height:1.15;letter-spacing:-.035em}
+.featured-papers .level-card>span:not(.level-code):not(.open-label){font-size:14px;color:#607277;max-width:24rem}
+.featured-papers .level-card .open-label{display:block;color:#174e94;font-weight:650;font-size:15px;margin-top:auto;padding-top:8px}
+.topic-shortcut{font-weight:650;color:#174e94;font-size:15px;display:inline-block;padding:8px 0}
+.full-archive{max-width:1060px;margin:22px auto 32px;background:#fff;border:1px solid #dce4e4;border-radius:10px}
+.full-archive>summary{padding:16px 18px;font-size:16px;font-weight:680;cursor:pointer;color:#172a2c}
+.full-archive>summary span{font-size:13px;font-weight:400;color:#607277;margin-left:12px}
+.full-archive[open]{max-width:none}
+.archive-content{padding:0 16px 16px}
+footer.wrap{max-width:1060px;color:#607277}
+@media(max-width:600px){.student-start{margin:24px auto 18px}.featured-papers{gap:10px}.featured-papers .level-card{padding:14px;min-height:200px;gap:8px}.featured-papers .level-card strong{font-size:21px}.featured-papers .level-card>span:not(.level-code):not(.open-label){font-size:12px}.featured-papers .level-card .open-label{font-size:13px}.full-archive>summary span{display:block;margin:4px 0 0}.archive-content{padding:0 8px 12px}}
+@media(max-width:360px){.featured-papers{grid-template-columns:1fr}.featured-papers .level-card{min-height:0}}
 </style>
 <script defer src="catalog.js"></script>
 
@@ -77,11 +102,18 @@ footer{margin-top:.65rem;border-top:1px solid var(--line);padding:.45rem 0;color
   <h1>Past Papers</h1>
 </div></header>
 <main class="wrap" id="main">
-  <nav class="featured-papers" aria-label="Leaving Certificate Mathematics past papers">
-    <a href="/past_papers_lc_maths_hl/"><small>Leaving Certificate Maths</small><strong>Higher Level</strong><span>Past papers · Solutions · Marking schemes · Questions by topic →</span></a>
-    <a href="/pplcol/"><small>Leaving Certificate Maths</small><strong>Ordinary Level</strong><span>Past papers · Solutions · Marking schemes →</span></a>
-  </nav>
-  <h2 class="archive-heading">Full exam archive</h2>
+  <section class="student-start" aria-labelledby="student-title">
+    <h2 id="student-title">Leaving Certificate Maths</h2>
+    <p>Choose your level.</p>
+    <nav class="featured-papers" aria-label="Leaving Certificate Mathematics past papers">
+      <a href="/past_papers_lc_maths_hl/?v=20261222-paper-cards" class="level-card"><span class="level-code">HL</span><strong>Higher Level</strong><span>Past papers, worked solutions and marking schemes</span><span class="open-label">Open Higher Level <span aria-hidden="true">→</span></span></a>
+      <a href="/pplcol/" class="level-card"><span class="level-code">OL</span><strong>Ordinary Level</strong><span>Past papers, worked solutions and marking schemes</span><span class="open-label">Open Ordinary Level <span aria-hidden="true">→</span></span></a>
+    </nav>
+    <a class="topic-shortcut" href="/past_papers_lc_maths_hl/?view=questions">Higher Level questions by topic →</a>
+  </section>
+  <details class="full-archive" id="full-archive">
+    <summary>Full exam archive <span>Other subjects, levels and older years</span></summary>
+    <div class="archive-content">
   <details class="help">
     <summary>Opening and saving PDFs in Chrome</summary>
     <ol>
@@ -123,6 +155,8 @@ footer{margin-top:.65rem;border-top:1px solid var(--line);padding:.45rem 0;color
     <p id="topic-count" class="muted" aria-live="polite"></p>
     <div id="questions" class="question-grid"></div>
   </section>
+    </div>
+  </details>
 </main>
 <footer class="wrap"><p>Sources <a href="https://www.examinations.ie/exammaterialarchive/">SEC Exam Material Archive</a> · <a href="https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/">Maynooth University archive</a> · <a href="https://www.betterexams.ie/">Better Exams index</a></p></footer>
 <noscript><p>Enable JavaScript to browse, or visit the <a href="https://www.examinations.ie/exammaterialarchive/">SEC Exam Material Archive</a>.</p></noscript>
@@ -134,6 +168,8 @@ const courseTopics = {
   second: ['Sets', 'Basic Geometry', 'Algebra', 'Applied Arithmetic', 'Distance, Speed, Time and Real-Life Graphs']
 };
 const $ = id => document.getElementById(id);
+const legacy = $('full-archive');
+if(new URLSearchParams(location.search).get('view')==='archive'||location.hash==='#full-archive')legacy.open=true;
 const course = $('course');
 const topicLevel = $('topic-level');
 const topic = $('topic');
