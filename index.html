@@ -59,7 +59,9 @@ select{border:1px solid #8fa4b0;border-radius:3px;padding:.17rem .25rem;backgrou
 .doc-link{font-weight:620}
 footer{margin-top:.65rem;border-top:1px solid var(--line);padding:.45rem 0;color:#53626b;font-size:.83rem}
 
-.topic-links{display:flex;flex-wrap:wrap;gap:.3rem .8rem;margin:0 0 .55rem}.dots a{width:24px;height:24px}.red{background:#e63329}.green{background:#3fae49}.blue{background:#2d7dd2}.black{background:#1a1a1a}</style>
+.topic-links{display:flex;flex-wrap:wrap;gap:.3rem .8rem;margin:0 0 .55rem}.dots a{width:24px;height:24px}.red{background:#e63329}.green{background:#3fae49}.blue{background:#2d7dd2}.black{background:#1a1a1a}
+.featured-papers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 18px}.featured-papers a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid #cbd5dc;border-radius:8px;background:#f8fafb;text-decoration:none;color:#172a2c;min-width:0}.featured-papers a:hover{border-color:#165681;background:#eef3f6}.featured-papers small{color:#53626b;font-size:.81rem}.featured-papers strong{font-size:clamp(1.05rem,3vw,1.45rem);line-height:1.2;color:#165681}.featured-papers span{font-size:.82rem;color:#53626b}.archive-heading{margin:0 0 .4rem;font-size:1.13rem}@media(max-width:440px){.featured-papers{gap:7px}.featured-papers a{padding:10px}.featured-papers span{font-size:.75rem}}
+</style>
 <script defer src="catalog.js"></script>
 
 <script defer src="./resource-menu.js?v=20261130-2"></script></head>
@@ -75,6 +77,11 @@ footer{margin-top:.65rem;border-top:1px solid var(--line);padding:.45rem 0;color
   <h1>Past Papers</h1>
 </div></header>
 <main class="wrap" id="main">
+  <nav class="featured-papers" aria-label="Leaving Certificate Mathematics past papers">
+    <a href="/past_papers_lc_maths_hl/"><small>Leaving Certificate Maths</small><strong>Higher Level</strong><span>Past papers · Solutions · Marking schemes · Questions by topic →</span></a>
+    <a href="/pplcol/"><small>Leaving Certificate Maths</small><strong>Ordinary Level</strong><span>Past papers · Solutions · Marking schemes →</span></a>
+  </nav>
+  <h2 class="archive-heading">Full exam archive</h2>
   <details class="help">
     <summary>Opening and saving PDFs in Chrome</summary>
     <ol>
